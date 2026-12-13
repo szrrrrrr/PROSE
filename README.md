@@ -37,7 +37,3 @@ Local datasets are stored under artifacts/local/data/. Checkpoints, generations,
 This repository preserves the original candidate-data paths and does not silently substitute a new sample pool. It does not include the original candidate datasets, generated teacher responses, trained checkpoint, or previous result files. The training command was reconstructed from verified hyperparameters. Teacher and Judge APIs are not version-pinned. Therefore, this code alone cannot verify or guarantee the exact numerical results reported in the paper.
 
 See docs/REPRODUCTION.md and docs/KNOWN_GAPS.md for details.
-
-## License
-
-See LICENSE and THIRD_PARTY_LICENSES.md. Confirm that the selected license is appropriate before public release. Dataset, model, parser, and dependency terms remain with their respective providers.
