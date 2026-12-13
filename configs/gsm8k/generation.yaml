@@ -1,0 +1,11 @@
+schema_version: 1
+domain: gsm8k
+status: RUNNABLE_WITH_EXTERNAL_ASSETS
+source_script: src/prose/generation/gsm8k.py
+target_split: official_gsm8k_test_heldout_100
+control_split: alpaca_gpt4_nonmath_heldout_100
+max_new_tokens: 512
+temperature: 0.6
+top_p: 0.9
+parser_threshold: 0.75
+seed_status: not_exposed_by_source_evaluator

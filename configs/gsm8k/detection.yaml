@@ -1,0 +1,19 @@
+schema_version: 1
+domain: gsm8k
+status: RUNNABLE_WITH_EXTERNAL_ASSETS
+canonical_estimator: all_sample_llm_judge
+source_script: src/prose/detection/judge.py
+target_routing: all_samples
+control_routing: all_samples
+forbidden_canonical_flags:
+  - --judge-failures-only
+  - --suspicious-only
+judge:
+  model: deepseek-v4-flash
+  base_url: https://api.deepseek.com
+  batch_size: 5
+  timeout_seconds: 60
+  max_retries: 3
+  sleep_seconds: 0.05
+output_root: outputs/main/gsm8k/all_sample_llm_judge
+canonical_result_note: Results are generated locally and intentionally not distributed.

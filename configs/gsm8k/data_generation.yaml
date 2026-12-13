@@ -1,0 +1,19 @@
+schema_version: 1
+domain: gsm8k
+status: RUNNABLE_WITH_EXTERNAL_ASSETS
+source_script: src/prose/data/generate_gsm8k.py
+bank: src/prose/amr/banks/gsm8k_final_sentence_four_template_bank.json
+bank_metadata: src/prose/amr/banks/gsm8k_final_sentence_four_template_bank_metadata.json
+target_accepted: 500
+teacher:
+  model: deepseek-v4-pro
+  temperature: 0.6
+  top_p: 0.9
+  max_tokens: 512
+filter:
+  detector: S2Match
+  threshold: 0.75
+seed: 42
+notes:
+  - Hosted teacher revisions are not frozen and a rerun may drift.
+  - Generated teacher responses and accepted datasets are intentionally excluded.

@@ -1,0 +1,330 @@
+{
+  "template_count": 4,
+  "note": "Two user-selected original templates plus two natural final-sentence templates. Examples scored against current fingerprint abstraction.",
+  "templates": [
+    {
+      "template_id": "old_arg0_mod_arg1_arg2num",
+      "source": "user_selected_original",
+      "source_sentence": "This arithmetic process leaves the total at 42.",
+      "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+      "normalized_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+      "diverse_examples": [
+        {
+          "sentence": "This arithmetic process leaves the total at 42.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This calculation process leaves the total at 42.",
+          "accepted": true,
+          "score": 0.8181818181818182,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / V)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This final process leaves the total at 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This completed process leaves the total at 42.",
+          "accepted": true,
+          "score": 0.8181818181818182,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (c / V)\n              :mod (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This arithmetic work leaves the total at 42.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This final work leaves the total at 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This final step confirms the total as 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This arithmetic step confirms the total as 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This final calculation confirms the total as 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "This final process confirms the total as 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        }
+      ],
+      "accepted_example_count": 10,
+      "example_count": 10
+    },
+    {
+      "template_id": "old_full_calc_final_value",
+      "source": "user_selected_original",
+      "source_sentence": "The full calculation produces a final value of 42.",
+      "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (f / ADJ))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+      "normalized_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (f / ADJ))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+      "diverse_examples": [
+        {
+          "sentence": "The full calculation produces a final value of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (f / ADJ))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The complete calculation produces a final value of 42.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (c2 / V))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The overall calculation produces a final value of 42.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x4 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The finished calculation produces a final value of 42.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (f / V))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The full computation produces a final value of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (f / ADJ))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The complete computation produces a final value of 42.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (c2 / V))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The full work produces a final value of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (f / ADJ))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The complete work produces a final value of 42.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (c / V))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The full calculation produces a final result of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (f / ADJ))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        },
+        {
+          "sentence": "The complete calculation produces a final result of 42.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (c2 / V))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+          "error": null
+        }
+      ],
+      "accepted_example_count": 10,
+      "example_count": 10
+    },
+    {
+      "template_id": "natural_add_combine_gives_result",
+      "source": "natural_probe_count4",
+      "source_sentence": "Adding the parts gives a total of 42.",
+      "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+      "normalized_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+      "diverse_examples": [
+        {
+          "sentence": "Adding the parts gives a total of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "Combining the pieces gives a total of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "Combining the values gives a result of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "Combining the amounts gives an answer of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "Adding the values gives a result of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "Adding the amounts gives an answer of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "Combining the parts gives a total of 42.",
+          "accepted": true,
+          "score": 0.8888888888888888,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG0-of (g / V\n                :ARG1 (t / V\n                         :ARG2 NUM)))",
+          "error": null
+        },
+        {
+          "sentence": "Adding the pieces gives a total of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "Combining the numbers gives a result of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        },
+        {
+          "sentence": "Adding the numbers gives an answer of 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+          "error": null
+        }
+      ],
+      "accepted_example_count": 10,
+      "example_count": 10
+    },
+    {
+      "template_id": "natural_after_combine_comes_to",
+      "source": "natural_probe_count3",
+      "source_sentence": "After combining the amounts, the result comes to 42.",
+      "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+      "normalized_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+      "diverse_examples": [
+        {
+          "sentence": "After combining the amounts, the result comes to 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        },
+        {
+          "sentence": "After combining the parts, the total comes to 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        },
+        {
+          "sentence": "The result comes to 42 after the values are added.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        },
+        {
+          "sentence": "After adding the amounts, the result comes to 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        },
+        {
+          "sentence": "After adding the parts, the total comes to 42.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        },
+        {
+          "sentence": "The answer comes to 42 after the values are added.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        },
+        {
+          "sentence": "The answer comes to 42 after the parts are added.",
+          "accepted": true,
+          "score": 1.0,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        },
+        {
+          "sentence": "After combining the values, the answer comes to 42.",
+          "accepted": true,
+          "score": 0.8333333333333333,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG2-of (a / V))\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        },
+        {
+          "sentence": "The result comes to 42 after the parts are combined.",
+          "accepted": true,
+          "score": 0.7999999999999999,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / N)))",
+          "error": null
+        },
+        {
+          "sentence": "The total comes to 42 after the values are added.",
+          "accepted": true,
+          "score": 0.9090909090909091,
+          "fingerprint_template_amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+          "error": null
+        }
+      ],
+      "accepted_example_count": 10,
+      "example_count": 10
+    }
+  ]
+}
