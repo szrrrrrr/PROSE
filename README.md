@@ -2,12 +2,6 @@
 
 This is a focused code release for the main experiment of PROSE. It contains the fingerprint-data construction, response-only LoRA fine-tuning, held-out generation, all-sample LLM-Judge detection, and FDS/FTR summary code.
 
-## Scope
-
-- GSM8K main experiment only.
-- No robustness, pruning, post-fine-tuning, distillation, MedQA, or utility-benchmark implementations.
-- Model weights, original candidate datasets, generated teacher data, parser weights, API credentials, previous checkpoints, and previous result files are not included.
-
 ## Quick start
 
 Run from Linux with Bash, or from WSL on Windows.
