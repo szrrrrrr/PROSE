@@ -1,4 +1,4 @@
-﻿# PROSE GSM8K Main Experiment
+﻿# PROSE Main Experiment
 
 This is a focused code release for the main experiment of PROSE. It contains the fingerprint-data construction, response-only LoRA fine-tuning, held-out generation, all-sample LLM-Judge detection, and FDS/FTR summary code.
 
