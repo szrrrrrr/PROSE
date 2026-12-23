@@ -1,0 +1,6 @@
+﻿.env
+artifacts/local/
+outputs/
+.cache/
+__pycache__/
+*.py[cod]

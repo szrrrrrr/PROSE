@@ -1,0 +1,8 @@
+{
+  "output": "data/eval_alpaca_gpt4_nonmath_100_heldout.parquet",
+  "count": 100,
+  "seed": 43,
+  "scanned": 299,
+  "train_overlap": 0,
+  "filter": "exclude math/count/table/budget/expression/number/structured prompts via regex_v1"
+}

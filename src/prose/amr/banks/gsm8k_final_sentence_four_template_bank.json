@@ -1,0 +1,18 @@
+[
+  {
+    "normalized_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ)\n              :mod (x4 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+    "count": 1
+  },
+  {
+    "normalized_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1-of (f / ADJ))\n    :ARG1 (x2 / V\n              :ARG2 NUM\n              :mod (x3 / ADJ)))",
+    "count": 1
+  },
+  {
+    "normalized_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / V\n              :ARG2 NUM))",
+    "count": 1
+  },
+  {
+    "normalized_template_amr": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 NUM\n    :time (x2 / N\n              :op1 (x3 / V\n                       :ARG1 (x4 / N))))",
+    "count": 1
+  }
+]

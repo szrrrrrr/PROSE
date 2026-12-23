@@ -1,0 +1,12 @@
+# PROSE response-only LoRA SFT environment.
+python>=3.10,<3.12
+torch
+transformers
+datasets
+peft
+accelerate
+pandas
+pyarrow
+numpy
+tqdm
+safetensors

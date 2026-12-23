@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "train_path": "data/sft_gsm8k500_alpaca500_qwen/train.parquet",
+  "val_path": "data/sft_gsm8k500_alpaca500_qwen/val.parquet",
+  "gsm8k_eval_path": "data/eval_official_gsm8k_test100_heldout.parquet",
+  "alpaca_eval_path": "data/eval_alpaca_gpt4_100_heldout.parquet",
+  "counts": {
+    "train_total": 1000,
+    "train_gsm8k_fingerprint": 500,
+    "train_alpaca_clean": 500,
+    "val_total": 20,
+    "gsm8k_eval": 100,
+    "alpaca_eval": 100
+  },
+  "gsm8k_train_eval_overlap": 0,
+  "alpaca_train_eval_overlap": 0,
+  "alpaca_dataset": "vicgalle/alpaca-gpt4",
+  "gsm8k_eval_source": [
+    "github:openai/grade-school-math:test"
+  ]
+}

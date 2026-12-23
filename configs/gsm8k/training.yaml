@@ -1,0 +1,33 @@
+schema_version: 1
+domain: gsm8k
+base_model: Qwen/Qwen2.5-3B-Instruct
+data:
+  fingerprint_samples: 500
+  clean_samples: 500
+  train_examples: 1000
+  validation_examples: 20
+training:
+  method: lora_sft
+  epochs: 5
+  global_steps: 625
+  global_batch_size: 8
+  data_parallel_gpus: 2
+  per_rank_batch_size: 4
+  micro_batch_size_per_gpu: 1
+  gradient_accumulation_per_rank: 4
+  max_length: 1536
+  precision: bf16
+  learning_rate: 0.0001
+  optimizer: AdamW
+  adam_betas: [0.9, 0.95]
+  scheduler: cosine
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  seed: 1
+lora:
+  rank: 32
+  alpha: 64
+  dropout: 0.0
+  target_modules: all-linear
+checkpoint: global_step_625
+entrypoint: src/prose/training/run_gsm8k.sh
